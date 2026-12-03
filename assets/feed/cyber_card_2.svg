@@ -32,28 +32,28 @@
   <!-- Title line 1 -->
   <text x="14" y="57"
         font-family="'Segoe UI', 'SF Pro Display', Arial, sans-serif"
-        font-size="13.5" font-weight="700" fill="#E6EDF3">New Django4Shell Vulnerability Enables Django RCE via</text>
+        font-size="13.5" font-weight="700" fill="#E6EDF3">8 Malicious PyPI Packages Use Python Dependencies as</text>
   <!-- Title line 2 -->
   <text x="14" y="75"
         font-family="'Segoe UI', 'SF Pro Display', Arial, sans-serif"
-        font-size="13.5" font-weight="700" fill="#E6EDF3">GeoDjango Form Validation</text>
+        font-size="13.5" font-weight="700" fill="#E6EDF3">Keys to Unlock Hidden Malware</text>
   <!-- Author & date -->
   <text x="14" y="97"
         font-family="'Segoe UI', Arial, sans-serif"
-        font-size="10.5" fill="#F87171">&#9997;&#65039; info@thehackernews.com (The Hacker Ne… &#183; Dec 02, 2026</text>
+        font-size="10.5" fill="#F87171">&#9997;&#65039; info@thehackernews.com (The Hacker Ne… &#183; Dec 03, 2026</text>
   <!-- Excerpt line 1 -->
   <text x="14" y="117"
         font-family="'Segoe UI', Georgia, serif"
-        font-size="11" fill="#8B949E" font-style="italic">&#8220;The maintainers of Django have released versions 6.1.4,</text>
+        font-size="11" fill="#8B949E" font-style="italic">&#8220;An &quot;active and evolving&quot; campaign targeting the Python</text>
   <!-- Excerpt line 2 -->
   <text x="14" y="133"
         font-family="'Segoe UI', Georgia, serif"
-        font-size="11" fill="#8B949E" font-style="italic">6.0.11, and 5.2.20 to address seven security vulnerab…&#8221;</text>
+        font-size="11" fill="#8B949E" font-style="italic">Package Index (PyPI) repository has been found to empl…&#8221;</text>
   <!-- Footer -->
   <line x1="14" y1="147" x2="476" y2="147"
         stroke="#21262d" stroke-width="1"/>
   <text x="14" y="160"
         font-family="'Courier New', 'Fira Code', monospace"
-        font-size="9.5" fill="#484F58">&#128279; The Hacker News &#183; &#128336; Updated 15:25 UTC</text>
+        font-size="9.5" fill="#484F58">&#128279; The Hacker News &#183; &#128336; Updated 17:48 UTC</text>
 
 </svg>
