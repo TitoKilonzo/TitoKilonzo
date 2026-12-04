@@ -32,28 +32,28 @@
   <!-- Title line 1 -->
   <text x="14" y="57"
         font-family="'Segoe UI', 'SF Pro Display', Arial, sans-serif"
-        font-size="13.5" font-weight="700" fill="#E6EDF3">Python 101: Your Complete Beginner&apos;s Guide from Setup</text>
+        font-size="13.5" font-weight="700" fill="#E6EDF3">Kimi K3.1 Pro vs Claude Opus 5.5: 93 Days Behind, Yet</text>
   <!-- Title line 2 -->
   <text x="14" y="75"
         font-family="'Segoe UI', 'SF Pro Display', Arial, sans-serif"
-        font-size="13.5" font-weight="700" fill="#E6EDF3">to Running Programs Introduction</text>
+        font-size="13.5" font-weight="700" fill="#E6EDF3">Ahead on Terminal-Bench</text>
   <!-- Author & date -->
   <text x="14" y="97"
         font-family="'Segoe UI', Arial, sans-serif"
-        font-size="10.5" fill="#34D399">&#9997;&#65039; Erick Mweri &#183; Dec 04, 2026</text>
+        font-size="10.5" fill="#34D399">&#9997;&#65039; Alan West &#183; Dec 04, 2026</text>
   <!-- Excerpt line 1 -->
   <text x="14" y="117"
         font-family="'Segoe UI', Georgia, serif"
-        font-size="11" fill="#8B949E" font-style="italic">&#8220;When we began learning python, we began by defining what</text>
+        font-size="11" fill="#8B949E" font-style="italic">&#8220;The best open-weight model you can download today, Kimi K3.1</text>
   <!-- Excerpt line 2 -->
   <text x="14" y="133"
         font-family="'Segoe UI', Georgia, serif"
-        font-size="11" fill="#8B949E" font-style="italic">python is. Python is a programming language. A progr…&#8221;</text>
+        font-size="11" fill="#8B949E" font-style="italic">Pro, is 93 days behind the best closed models. T…&#8221;</text>
   <!-- Footer -->
   <line x1="14" y1="147" x2="476" y2="147"
         stroke="#21262d" stroke-width="1"/>
   <text x="14" y="160"
         font-family="'Courier New', 'Fira Code', monospace"
-        font-size="9.5" fill="#484F58">&#128279; DEV Community &#183; &#128336; Updated 09:28 UTC</text>
+        font-size="9.5" fill="#484F58">&#128279; DEV Community &#183; &#128336; Updated 18:42 UTC</text>
 
 </svg>
