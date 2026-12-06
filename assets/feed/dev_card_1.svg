@@ -32,28 +32,28 @@
   <!-- Title line 1 -->
   <text x="14" y="57"
         font-family="'Segoe UI', 'SF Pro Display', Arial, sans-serif"
-        font-size="13.5" font-weight="700" fill="#E6EDF3">FLUX 3 Image Klein on a 16 GB laptop GPU: seconds per</text>
+        font-size="13.5" font-weight="700" fill="#E6EDF3">Why Raw Qualtrics Exports Turned Cronbach&apos;s Alpha Into</text>
   <!-- Title line 2 -->
   <text x="14" y="75"
         font-family="'Segoe UI', 'SF Pro Display', Arial, sans-serif"
-        font-size="13.5" font-weight="700" fill="#E6EDF3">image and peak VRAM, measured</text>
+        font-size="13.5" font-weight="700" fill="#E6EDF3">-0.010 in Python</text>
   <!-- Author & date -->
   <text x="14" y="97"
         font-family="'Segoe UI', Arial, sans-serif"
-        font-size="10.5" fill="#34D399">&#9997;&#65039; GiggaDev &#183; Dec 06, 2026</text>
+        font-size="10.5" fill="#34D399">&#9997;&#65039; Nylah Reynard &#183; Dec 06, 2026</text>
   <!-- Excerpt line 1 -->
   <text x="14" y="117"
         font-family="'Segoe UI', Georgia, serif"
-        font-size="11" fill="#8B949E" font-style="italic">&#8220;I measure open-weight models on one 16 GB laptop GPU and</text>
+        font-size="11" fill="#8B949E" font-style="italic">&#8220;Last month I wired a multi-platform survey ingestion</text>
   <!-- Excerpt line 2 -->
   <text x="14" y="133"
         font-family="'Segoe UI', Georgia, serif"
-        font-size="11" fill="#8B949E" font-style="italic">publish the numbers with the raw data. This run is i…&#8221;</text>
+        font-size="11" fill="#8B949E" font-style="italic">pipeline into a Python reliability script, pointed it at…&#8221;</text>
   <!-- Footer -->
   <line x1="14" y1="147" x2="476" y2="147"
         stroke="#21262d" stroke-width="1"/>
   <text x="14" y="160"
         font-family="'Courier New', 'Fira Code', monospace"
-        font-size="9.5" fill="#484F58">&#128279; DEV Community &#183; &#128336; Updated 01:28 UTC</text>
+        font-size="9.5" fill="#484F58">&#128279; DEV Community &#183; &#128336; Updated 09:53 UTC</text>
 
 </svg>

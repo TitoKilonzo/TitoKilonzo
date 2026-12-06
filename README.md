@@ -33,7 +33,7 @@
 > *Automated hourly updates — AI & Claude · Cybersecurity · Tech Advances · Dev Insights*
 
 <!-- FEED:START -->
-> 🕐 **Live Feed Last Refreshed:** `2026-12-06 at 01:28 UTC` — updates automatically every hour via GitHub Actions.
+> 🕐 **Live Feed Last Refreshed:** `2026-12-06 at 09:53 UTC` — updates automatically every hour via GitHub Actions.
 
 ### 🤖 AI & Claude
 
@@ -79,10 +79,10 @@
 <table>
 <tr>
 <td width="50%" align="center" valign="top">
-<a href="https://dev.to/giggadev/flux-3-image-klein-on-a-16-gb-laptop-gpu-seconds-per-image-and-peak-vram-measured-3pc4"><img src="assets/feed/dev_card_1.svg" width="100%" alt="Article Card"/></a>
+<a href="https://dev.to/yotta-fish/why-raw-qualtrics-exports-turned-cronbachs-alpha-into-0010-in-python-13i6"><img src="assets/feed/dev_card_1.svg" width="100%" alt="Article Card"/></a>
 </td>
 <td width="50%" align="center" valign="top">
-<a href="https://dev.to/jeff_feldman_7ab3898/your-api-endpoint-got-slow-and-nobody-knows-why-8-mac-tools-id-chain-to-profile-it-with-an-ai-3ll8"><img src="assets/feed/dev_card_2.svg" width="100%" alt="Article Card"/></a>
+<a href="https://dev.to/takbirzaman/three-ways-webhook-integrations-lose-events-and-how-to-test-for-each-3h56"><img src="assets/feed/dev_card_2.svg" width="100%" alt="Article Card"/></a>
 </td>
 </tr>
 </table>
