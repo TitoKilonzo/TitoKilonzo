@@ -32,11 +32,11 @@
   <!-- Title line 1 -->
   <text x="14" y="57"
         font-family="'Segoe UI', 'SF Pro Display', Arial, sans-serif"
-        font-size="13.5" font-weight="700" fill="#E6EDF3">Patchwork Hackers Target 123 Organizations in</text>
+        font-size="13.5" font-weight="700" fill="#E6EDF3">AI-Assisted Hacker Breaches Apereo CAS Servers, Steals</text>
   <!-- Title line 2 -->
   <text x="14" y="75"
         font-family="'Segoe UI', 'SF Pro Display', Arial, sans-serif"
-        font-size="13.5" font-weight="700" fill="#E6EDF3">Espionage Campaigns Using BADNEWS Backdoor</text>
+        font-size="13.5" font-weight="700" fill="#E6EDF3">About 9,000 MFA Secrets</text>
   <!-- Author & date -->
   <text x="14" y="97"
         font-family="'Segoe UI', Arial, sans-serif"
@@ -44,16 +44,16 @@
   <!-- Excerpt line 1 -->
   <text x="14" y="117"
         font-family="'Segoe UI', Georgia, serif"
-        font-size="11" fill="#8B949E" font-style="italic">&#8220;Cybersecurity researchers have disclosed multiple cyber</text>
+        font-size="11" fill="#8B949E" font-style="italic">&#8220;An unknown threat actor has been observed leveraging a large</text>
   <!-- Excerpt line 2 -->
   <text x="14" y="133"
         font-family="'Segoe UI', Georgia, serif"
-        font-size="11" fill="#8B949E" font-style="italic">espionage campaigns orchestrated by an India-nexus th…&#8221;</text>
+        font-size="11" fill="#8B949E" font-style="italic">language model (LLM)-assisted workflow to target…&#8221;</text>
   <!-- Footer -->
   <line x1="14" y1="147" x2="476" y2="147"
         stroke="#21262d" stroke-width="1"/>
   <text x="14" y="160"
         font-family="'Courier New', 'Fira Code', monospace"
-        font-size="9.5" fill="#484F58">&#128279; The Hacker News &#183; &#128336; Updated 09:31 UTC</text>
+        font-size="9.5" fill="#484F58">&#128279; The Hacker News &#183; &#128336; Updated 23:34 UTC</text>
 
 </svg>
