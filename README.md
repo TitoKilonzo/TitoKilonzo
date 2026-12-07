@@ -33,7 +33,7 @@
 > *Automated hourly updates — AI & Claude · Cybersecurity · Tech Advances · Dev Insights*
 
 <!-- FEED:START -->
-> 🕐 **Live Feed Last Refreshed:** `2026-12-06 at 18:31 UTC` — updates automatically every hour via GitHub Actions.
+> 🕐 **Live Feed Last Refreshed:** `2026-12-07 at 00:56 UTC` — updates automatically every hour via GitHub Actions.
 
 ### 🤖 AI & Claude
 
@@ -79,10 +79,10 @@
 <table>
 <tr>
 <td width="50%" align="center" valign="top">
-<a href="https://dev.to/almachquant/building-a-polymarket-breakout-bot-detecting-momentum-without-chasing-false-signals-ald"><img src="assets/feed/dev_card_1.svg" width="100%" alt="Article Card"/></a>
+<a href="https://dev.to/caspianhayes3586/healthtech-vector-upserts-fixing-dimension-mismatch-before-relevance-reranking-4da"><img src="assets/feed/dev_card_1.svg" width="100%" alt="Article Card"/></a>
 </td>
 <td width="50%" align="center" valign="top">
-<a href="https://dev.to/mtahir27/taming-third-party-scripts-boost-core-web-vitals-and-lcp-by-up-to-30-5f01"><img src="assets/feed/dev_card_2.svg" width="100%" alt="Article Card"/></a>
+<a href="https://dev.to/s_l_d1e1e748350b92d29c733/extracting-zugferd-pdfa-3-xml-in-nodejs-without-heavy-dependencies-plus-xxe-zip-bomb-guards-4f0j"><img src="assets/feed/dev_card_2.svg" width="100%" alt="Article Card"/></a>
 </td>
 </tr>
 </table>
