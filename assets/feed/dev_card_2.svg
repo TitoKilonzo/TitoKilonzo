@@ -32,28 +32,28 @@
   <!-- Title line 1 -->
   <text x="14" y="57"
         font-family="'Segoe UI', 'SF Pro Display', Arial, sans-serif"
-        font-size="13.5" font-weight="700" fill="#E6EDF3">Beyond Holding a Token: Exploring PROS Utility Through</text>
+        font-size="13.5" font-weight="700" fill="#E6EDF3">Safari 27.3 Adds Global Privacy Control to Signal a</text>
   <!-- Title line 2 -->
   <text x="14" y="75"
         font-family="'Segoe UI', 'SF Pro Display', Arial, sans-serif"
-        font-size="13.5" font-weight="700" fill="#E6EDF3">the TRON Swap Ecosystem</text>
+        font-size="13.5" font-weight="700" fill="#E6EDF3">Single Opt-Out of Personal Data Sales and Sharing</text>
   <!-- Author & date -->
   <text x="14" y="97"
         font-family="'Segoe UI', Arial, sans-serif"
-        font-size="10.5" fill="#34D399">&#9997;&#65039; CoinMarketPro &#183; Dec 16, 2026</text>
+        font-size="10.5" fill="#34D399">&#9997;&#65039; Joho no Todai &#183; Dec 16, 2026</text>
   <!-- Excerpt line 1 -->
   <text x="14" y="117"
         font-family="'Segoe UI', Georgia, serif"
-        font-size="11" fill="#8B949E" font-style="italic">&#8220;Buying a cryptocurrency is only the beginning. What happens</text>
+        font-size="11" fill="#8B949E" font-style="italic">&#8220;Apple added Global Privacy Control (GPC) in Safari 27.3.</text>
   <!-- Excerpt line 2 -->
   <text x="14" y="133"
         font-family="'Segoe UI', Georgia, serif"
-        font-size="11" fill="#8B949E" font-style="italic">when you want to exchange it, move between assets…&#8221;</text>
+        font-size="11" fill="#8B949E" font-style="italic">Enable the setting once and Safari will automaticall…&#8221;</text>
   <!-- Footer -->
   <line x1="14" y1="147" x2="476" y2="147"
         stroke="#21262d" stroke-width="1"/>
   <text x="14" y="160"
         font-family="'Courier New', 'Fira Code', monospace"
-        font-size="9.5" fill="#484F58">&#128279; DEV Community &#183; &#128336; Updated 03:27 UTC</text>
+        font-size="9.5" fill="#484F58">&#128279; DEV Community &#183; &#128336; Updated 15:03 UTC</text>
 
 </svg>
