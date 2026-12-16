@@ -40,16 +40,16 @@
   <!-- Excerpt line 1 -->
   <text x="14" y="99"
         font-family="'Segoe UI', Georgia, serif"
-        font-size="11" fill="#8B949E" font-style="italic">&#8220;Internal documents suggest Meta will fall short of one of</text>
+        font-size="11" fill="#8B949E" font-style="italic">&#8220;Internal documents suggested Meta will fall short of one</text>
   <!-- Excerpt line 2 -->
   <text x="14" y="115"
         font-family="'Segoe UI', Georgia, serif"
-        font-size="11" fill="#8B949E" font-style="italic">its computing capacity targets for 2026, while an i…&#8221;</text>
+        font-size="11" fill="#8B949E" font-style="italic">computing capacity target for 2026, while an influx …&#8221;</text>
   <!-- Footer -->
   <line x1="14" y1="129" x2="476" y2="129"
         stroke="#21262d" stroke-width="1"/>
   <text x="14" y="142"
         font-family="'Courier New', 'Fira Code', monospace"
-        font-size="9.5" fill="#484F58">&#128279; WIRED &#183; &#128336; Updated 15:03 UTC</text>
+        font-size="9.5" fill="#484F58">&#128279; WIRED &#183; &#128336; Updated 22:53 UTC</text>
 
 </svg>
