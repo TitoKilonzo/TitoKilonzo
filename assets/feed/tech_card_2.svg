@@ -32,11 +32,11 @@
   <!-- Title line 1 -->
   <text x="14" y="57"
         font-family="'Segoe UI', 'SF Pro Display', Arial, sans-serif"
-        font-size="13.5" font-weight="700" fill="#E6EDF3">What to Watch: The 20 Best Movies About Technology,</text>
+        font-size="13.5" font-weight="700" fill="#E6EDF3">20 Best TV Shows About Technology, AI, and Sci-Fi,</text>
   <!-- Title line 2 -->
   <text x="14" y="75"
         font-family="'Segoe UI', 'SF Pro Display', Arial, sans-serif"
-        font-size="13.5" font-weight="700" fill="#E6EDF3">AI, and Surveillance</text>
+        font-size="13.5" font-weight="700" fill="#E6EDF3">Picked by WIRED Editors</text>
   <!-- Author & date -->
   <text x="14" y="97"
         font-family="'Segoe UI', Arial, sans-serif"
@@ -44,16 +44,16 @@
   <!-- Excerpt line 1 -->
   <text x="14" y="117"
         font-family="'Segoe UI', Georgia, serif"
-        font-size="11" fill="#8B949E" font-style="italic">&#8220;The best movies can either tighten our grip on our tech-</text>
+        font-size="11" fill="#8B949E" font-style="italic">&#8220;The best television shows reflect our fears and give shape</text>
   <!-- Excerpt line 2 -->
   <text x="14" y="133"
         font-family="'Segoe UI', Georgia, serif"
-        font-size="11" fill="#8B949E" font-style="italic">accelerated reality or take us completely, blissfully…&#8221;</text>
+        font-size="11" fill="#8B949E" font-style="italic">to our ambitions. They also keep us informed, ente…&#8221;</text>
   <!-- Footer -->
   <line x1="14" y1="147" x2="476" y2="147"
         stroke="#21262d" stroke-width="1"/>
   <text x="14" y="160"
         font-family="'Courier New', 'Fira Code', monospace"
-        font-size="9.5" fill="#484F58">&#128279; WIRED &#183; &#128336; Updated 13:38 UTC</text>
+        font-size="9.5" fill="#484F58">&#128279; WIRED &#183; &#128336; Updated 18:38 UTC</text>
 
 </svg>
