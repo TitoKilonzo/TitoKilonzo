@@ -33,7 +33,7 @@
 > *Automated hourly updates — AI & Claude · Cybersecurity · Tech Advances · Dev Insights*
 
 <!-- FEED:START -->
-> 🕐 **Live Feed Last Refreshed:** `2026-12-18 at 22:37 UTC` — updates automatically every hour via GitHub Actions.
+> 🕐 **Live Feed Last Refreshed:** `2026-12-19 at 01:53 UTC` — updates automatically every hour via GitHub Actions.
 
 ### 🤖 AI & Claude
 
@@ -79,10 +79,10 @@
 <table>
 <tr>
 <td width="50%" align="center" valign="top">
-<a href="https://dev.to/elibennett128/extract-embedded-images-from-a-pdf-for-customer-document-verification-5dm8"><img src="assets/feed/dev_card_1.svg" width="100%" alt="Article Card"/></a>
+<a href="https://dev.to/luka_3f773b010e03a19a242a/koboldcpp-local-gpu-vs-hosted-open-weights-uncensored-api-real-cost-vram-and-latency-math-ndk"><img src="assets/feed/dev_card_1.svg" width="100%" alt="Article Card"/></a>
 </td>
 <td width="50%" align="center" valign="top">
-<a href="https://dev.to/andersonfdom/deep-link-de-pedido-no-whatsapp-o-que-um-catalogo-enxuto-precisa-gerar-e-validar-1lg6"><img src="assets/feed/dev_card_2.svg" width="100%" alt="Article Card"/></a>
+<a href="https://dev.to/luka_3f773b010e03a19a242a/cutting-sillytavern-lorebook-character-card-api-costs-by-90-with-openai-compatible-prompt-caching-2bab"><img src="assets/feed/dev_card_2.svg" width="100%" alt="Article Card"/></a>
 </td>
 </tr>
 </table>
