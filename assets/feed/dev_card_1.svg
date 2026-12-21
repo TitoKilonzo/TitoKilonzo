@@ -32,28 +32,28 @@
   <!-- Title line 1 -->
   <text x="14" y="57"
         font-family="'Segoe UI', 'SF Pro Display', Arial, sans-serif"
-        font-size="13.5" font-weight="700" fill="#E6EDF3">Fixing an Off-by-One Inventory Bug with 12 Boundary</text>
+        font-size="13.5" font-weight="700" fill="#E6EDF3">What Is Q4_K_M Quantization? A Plain-English Guide for</text>
   <!-- Title line 2 -->
   <text x="14" y="75"
         font-family="'Segoe UI', 'SF Pro Display', Arial, sans-serif"
-        font-size="13.5" font-weight="700" fill="#E6EDF3">Tests &amp; Verification Report in 52s via BFBTcode</text>
+        font-size="13.5" font-weight="700" fill="#E6EDF3">Local AI</text>
   <!-- Author & date -->
   <text x="14" y="97"
         font-family="'Segoe UI', Arial, sans-serif"
-        font-size="10.5" fill="#34D399">&#9997;&#65039; Futong Dong &#183; Dec 20, 2026</text>
+        font-size="10.5" fill="#34D399">&#9997;&#65039; sarma bkp &#183; Dec 21, 2026</text>
   <!-- Excerpt line 1 -->
   <text x="14" y="117"
         font-family="'Segoe UI', Georgia, serif"
-        font-size="11" fill="#8B949E" font-style="italic">&#8220;Catching the Classic Off-by-One Inventory Bug Before It</text>
+        font-size="11" fill="#8B949E" font-style="italic">&#8220;Q4_K_M is a way of shrinking a large language model so it</text>
   <!-- Excerpt line 2 -->
   <text x="14" y="133"
         font-family="'Segoe UI', Georgia, serif"
-        font-size="11" fill="#8B949E" font-style="italic">Rejects Valid Orders An off-by-one comparison in an i…&#8221;</text>
+        font-size="11" fill="#8B949E" font-style="italic">runs on ordinary hardware. It stores most of the mo…&#8221;</text>
   <!-- Footer -->
   <line x1="14" y1="147" x2="476" y2="147"
         stroke="#21262d" stroke-width="1"/>
   <text x="14" y="160"
         font-family="'Courier New', 'Fira Code', monospace"
-        font-size="9.5" fill="#484F58">&#128279; DEV Community &#183; &#128336; Updated 20:27 UTC</text>
+        font-size="9.5" fill="#484F58">&#128279; DEV Community &#183; &#128336; Updated 00:10 UTC</text>
 
 </svg>
