@@ -32,28 +32,28 @@
   <!-- Title line 1 -->
   <text x="14" y="57"
         font-family="'Segoe UI', 'SF Pro Display', Arial, sans-serif"
-        font-size="13.5" font-weight="700" fill="#E6EDF3">What Is Q4_K_M Quantization? A Plain-English Guide for</text>
+        font-size="13.5" font-weight="700" fill="#E6EDF3">What a bot slot does not give you, and when you need a</text>
   <!-- Title line 2 -->
   <text x="14" y="75"
         font-family="'Segoe UI', 'SF Pro Display', Arial, sans-serif"
-        font-size="13.5" font-weight="700" fill="#E6EDF3">Local AI</text>
+        font-size="13.5" font-weight="700" fill="#E6EDF3">VPS instead</text>
   <!-- Author & date -->
   <text x="14" y="97"
         font-family="'Segoe UI', Arial, sans-serif"
-        font-size="10.5" fill="#34D399">&#9997;&#65039; sarma bkp &#183; Dec 21, 2026</text>
+        font-size="10.5" fill="#34D399">&#9997;&#65039; BotSlots &#183; Dec 21, 2026</text>
   <!-- Excerpt line 1 -->
   <text x="14" y="117"
         font-family="'Segoe UI', Georgia, serif"
-        font-size="11" fill="#8B949E" font-style="italic">&#8220;Q4_K_M is a way of shrinking a large language model so it</text>
+        font-size="11" fill="#8B949E" font-style="italic">&#8220;Every hosting page lists what you get. The refunds come from</text>
   <!-- Excerpt line 2 -->
   <text x="14" y="133"
         font-family="'Segoe UI', Georgia, serif"
-        font-size="11" fill="#8B949E" font-style="italic">runs on ordinary hardware. It stores most of the mo…&#8221;</text>
+        font-size="11" fill="#8B949E" font-style="italic">what people assumed they also get. Here is the l…&#8221;</text>
   <!-- Footer -->
   <line x1="14" y1="147" x2="476" y2="147"
         stroke="#21262d" stroke-width="1"/>
   <text x="14" y="160"
         font-family="'Courier New', 'Fira Code', monospace"
-        font-size="9.5" fill="#484F58">&#128279; DEV Community &#183; &#128336; Updated 00:10 UTC</text>
+        font-size="9.5" fill="#484F58">&#128279; DEV Community &#183; &#128336; Updated 06:52 UTC</text>
 
 </svg>
