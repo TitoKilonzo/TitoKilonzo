@@ -32,24 +32,24 @@
   <!-- Title line 1 -->
   <text x="14" y="57"
         font-family="'Segoe UI', 'SF Pro Display', Arial, sans-serif"
-        font-size="13.5" font-weight="700" fill="#E6EDF3">This Is What a Quantum Guitar Sounds Like</text>
+        font-size="13.5" font-weight="700" fill="#E6EDF3">It’s Official. I’m a Widget Guy Now</text>
   <!-- Author & date -->
   <text x="14" y="79"
         font-family="'Segoe UI', Arial, sans-serif"
-        font-size="10.5" fill="#60A5FA">&#9997;&#65039; Javier Carbajal &#183; Dec 25, 2026</text>
+        font-size="10.5" fill="#60A5FA">&#9997;&#65039; Reece Rogers &#183; Dec 27, 2026</text>
   <!-- Excerpt line 1 -->
   <text x="14" y="99"
         font-family="'Segoe UI', Georgia, serif"
-        font-size="11" fill="#8B949E" font-style="italic">&#8220;A metal musician and physics professor built a quantum</text>
+        font-size="11" fill="#8B949E" font-style="italic">&#8220;After I used Anthropic’s Claude to generate multiple</text>
   <!-- Excerpt line 2 -->
   <text x="14" y="115"
         font-family="'Segoe UI', Georgia, serif"
-        font-size="11" fill="#8B949E" font-style="italic">guitar, the sound of which is manipulated by a qubit i…&#8221;</text>
+        font-size="11" fill="#8B949E" font-style="italic">personalized widgets, my smartphone feels less like a co…&#8221;</text>
   <!-- Footer -->
   <line x1="14" y1="129" x2="476" y2="129"
         stroke="#21262d" stroke-width="1"/>
   <text x="14" y="142"
         font-family="'Courier New', 'Fira Code', monospace"
-        font-size="9.5" fill="#484F58">&#128279; WIRED &#183; &#128336; Updated 06:50 UTC</text>
+        font-size="9.5" fill="#484F58">&#128279; WIRED &#183; &#128336; Updated 14:13 UTC</text>
 
 </svg>
