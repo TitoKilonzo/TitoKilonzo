@@ -32,28 +32,28 @@
   <!-- Title line 1 -->
   <text x="14" y="57"
         font-family="'Segoe UI', 'SF Pro Display', Arial, sans-serif"
-        font-size="13.5" font-weight="700" fill="#E6EDF3">Moving 8 Sites from Vercel and Supabase to a VPS with</text>
+        font-size="13.5" font-weight="700" fill="#E6EDF3">MCP tool poisoning and rug pulls, explained (and how</text>
   <!-- Title line 2 -->
   <text x="14" y="75"
         font-family="'Segoe UI', 'SF Pro Display', Arial, sans-serif"
-        font-size="13.5" font-weight="700" fill="#E6EDF3">Claude Code: 7 Gaps We Found After “All Done”</text>
+        font-size="13.5" font-weight="700" fill="#E6EDF3">to prevent them)</text>
   <!-- Author & date -->
   <text x="14" y="97"
         font-family="'Segoe UI', Arial, sans-serif"
-        font-size="10.5" fill="#34D399">&#9997;&#65039; Kazushi Inui &#183; Dec 30, 2026</text>
+        font-size="10.5" fill="#34D399">&#9997;&#65039; kosa8 &#183; Dec 31, 2026</text>
   <!-- Excerpt line 1 -->
   <text x="14" y="117"
         font-family="'Segoe UI', Georgia, serif"
-        font-size="11" fill="#8B949E" font-style="italic">&#8220;This is an English translation of my article in Japanese on</text>
+        font-size="11" fill="#8B949E" font-style="italic">&#8220;MCP tool poisoning hides instructions for the model inside a</text>
   <!-- Excerpt line 2 -->
   <text x="14" y="133"
         font-family="'Segoe UI', Georgia, serif"
-        font-size="11" fill="#8B949E" font-style="italic">Zenn , published on December 17, 2026. I used AI …&#8221;</text>
+        font-size="11" fill="#8B949E" font-style="italic">tool&apos;s description, and a rug pull swaps a harml…&#8221;</text>
   <!-- Footer -->
   <line x1="14" y1="147" x2="476" y2="147"
         stroke="#21262d" stroke-width="1"/>
   <text x="14" y="160"
         font-family="'Courier New', 'Fira Code', monospace"
-        font-size="9.5" fill="#484F58">&#128279; DEV Community &#183; &#128336; Updated 23:07 UTC</text>
+        font-size="9.5" fill="#484F58">&#128279; DEV Community &#183; &#128336; Updated 00:19 UTC</text>
 
 </svg>
